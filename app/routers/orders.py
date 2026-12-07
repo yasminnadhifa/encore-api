@@ -1,17 +1,16 @@
-import json
-import threading
+import os
 from datetime import datetime, timezone
 
 from fastapi import APIRouter, Depends
 from pydantic import BaseModel, ConfigDict, Field
+from pymongo import MongoClient, ReturnDocument
 
 from ..security import require_api_key
-from ..store import DATA_DIR, read_json
+from ..store import read_json
 
 router = APIRouter(prefix="/orders", tags=["orders"], dependencies=[Depends(require_api_key)])
 
-ORDERS_FILE = DATA_DIR / "orders.json"
-LOCK = threading.Lock()
+DB = MongoClient(os.getenv("MONGODB_URI") or "mongodb://localhost:27017")[os.getenv("MONGODB_DB") or "encore"]
 DATE = r"^\d{6}$"
 
 
@@ -66,14 +65,9 @@ def find(filename: str, field: str, value: str | None) -> dict | None:
     return None
 
 
-def load_orders() -> list[dict]:
-    if not ORDERS_FILE.exists():
-        return []
-    return json.loads(ORDERS_FILE.read_text(encoding="utf-8"))
-
-
-def save_orders(orders: list[dict]):
-    ORDERS_FILE.write_text(json.dumps(orders, ensure_ascii=False, indent=2), encoding="utf-8")
+def next_sequence() -> int:
+    counter = DB.counters.find_one_and_update({"_id": "orders"}, {"$inc": {"value": 1}}, upsert=True, return_document=ReturnDocument.AFTER)
+    return counter["value"]
 
 
 @router.post("", status_code=201)
@@ -102,53 +96,50 @@ def create_order(order: Order):
     if errors:
         raise ApiError(422, errors)
 
-    with LOCK:
-        orders = load_orders()
-        sequence = len(orders) + 1
-        entry_no = f"{360000 + sequence:010d}"
-        lines = [
-            {
-                **line.model_dump(),
-                "detail_no": f"{index:02d}",
-                "order_no": f"{sequence * 100 + index:09d}-01",
-                "item_name": product.get("product_name"),
-                "delivery_date": line.delivery_date or order.final_delivery_date,
-                "arrangement_status": "未",
-            }
-            for index, (line, product) in enumerate(zip(order.lines, products), start=1)
-        ]
-        record = {
-            **order.model_dump(exclude={"lines"}),
-            "entry_no": entry_no,
-            "activity_name": activity.get("activity_unit_name"),
-            "customer_name": " ".join(part for part in [customer.get("company_name"), customer.get("branch_name")] if part),
-            "currency_code": customer.get("currency_code"),
-            "consumer_code": vessel.get("end_user_code"),
-            "consumer_name": vessel.get("end_user_name"),
-            "vessel_name": vessel.get("vessel_name_display"),
-            "destination_name": destination.get("ship_to_name"),
-            "delivery_address": destination.get("ship_to_address"),
-            "delivery_phone": destination.get("ship_to_phone_no"),
-            "final_delivery_code": final_destination.get("ship_to_code"),
-            "final_delivery_name": final_destination.get("ship_to_name"),
-            "agent_name": agent.get("agent_name") if agent else None,
-            "created_at": datetime.now(timezone.utc).isoformat(),
-            "lines": lines,
+    sequence = next_sequence()
+    entry_no = f"{360000 + sequence:010d}"
+    lines = [
+        {
+            **line.model_dump(),
+            "detail_no": f"{index:02d}",
+            "order_no": f"{sequence * 100 + index:09d}-01",
+            "item_name": product.get("product_name"),
+            "delivery_date": line.delivery_date or order.final_delivery_date,
+            "arrangement_status": "未",
         }
-        orders.append(record)
-        save_orders(orders)
+        for index, (line, product) in enumerate(zip(order.lines, products), start=1)
+    ]
+    record = {
+        **order.model_dump(exclude={"lines"}),
+        "entry_no": entry_no,
+        "activity_name": activity.get("activity_unit_name"),
+        "customer_name": " ".join(part for part in [customer.get("company_name"), customer.get("branch_name")] if part),
+        "currency_code": customer.get("currency_code"),
+        "consumer_code": vessel.get("end_user_code"),
+        "consumer_name": vessel.get("end_user_name"),
+        "vessel_name": vessel.get("vessel_name_display"),
+        "destination_name": destination.get("ship_to_name"),
+        "delivery_address": destination.get("ship_to_address"),
+        "delivery_phone": destination.get("ship_to_phone_no"),
+        "final_delivery_code": final_destination.get("ship_to_code"),
+        "final_delivery_name": final_destination.get("ship_to_name"),
+        "agent_name": agent.get("agent_name") if agent else None,
+        "created_at": datetime.now(timezone.utc).isoformat(),
+        "lines": lines,
+    }
+    DB.orders.insert_one({**record})
 
     return {"entry_no": entry_no, "lines": [{"detail_no": line["detail_no"], "order_no": line["order_no"]} for line in lines]}
 
 
 @router.get("")
 def list_orders():
-    return load_orders()
+    return list(DB.orders.find({}, {"_id": 0}).sort("entry_no", 1))
 
 
 @router.get("/{entry_no}")
 def get_order(entry_no: str):
-    order = next((item for item in load_orders() if item["entry_no"] == entry_no), None)
+    order = DB.orders.find_one({"entry_no": entry_no}, {"_id": 0})
     if order is None:
         raise ApiError(404, [f"entry_no '{entry_no}' not found"])
     return order

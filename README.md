@@ -33,7 +33,7 @@ ENCORE enters an order in two screens (sheets `Step1_Order_Reg` and `Step2_Order
 
 Required: `activity_code`, `customer_code`, `vessel_code`, `destination_code`, `final_delivery_date` (YYMMDD), and at least one line with `item_code` and `quantity`. Unknown fields are rejected, and every code is checked against the masters. Success is a `2xx` status; every error is a non-`2xx` status with `{"message": "..."}` listing all problems in one text, e.g. `422 {"message": "customer_code 'XXXX' not found; lines[0].item_code 'NOPE' not found"}`. The vessel code is compared without leading zeros, because the Vessel sheet stores `015425` as `15425`.
 
-The response carries the `entry_no` and a `detail_no` / `order_no` per line. Orders are kept in `app/data/orders.json`; delete the file to start over.
+The response carries the `entry_no` and a `detail_no` / `order_no` per line. Orders are kept in MongoDB (`MONGODB_URI`, database `MONGODB_DB`, default `encore`); drop the `orders` and `counters` collections to start over.
 
 ```bash
 curl -X POST -H "X-API-Key: changeme" -H "Content-Type: application/json" http://localhost:7102/orders \

@@ -9,6 +9,20 @@ services:
       - "7102:7102"
     environment:
       API_KEY: ${API_KEY:-changeme}
+      MONGODB_URI: ${MONGODB_URI:-mongodb://msvr-encore-mongo:27017}
+      MONGODB_DB: ${MONGODB_DB:-encore}
     volumes:
       - ./app/data:/app/app/data
+    depends_on:
+      - msvr-encore-mongo
     restart: unless-stopped
+
+  msvr-encore-mongo:
+    image: mongo:7.0
+    container_name: msvr-encore-mongo
+    volumes:
+      - encore-mongo:/data/db
+    restart: unless-stopped
+
+volumes:
+  encore-mongo:
