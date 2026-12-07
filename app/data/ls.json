@@ -1,0 +1,138 @@
+[
+  {
+    "ls_code": "MF$",
+    "ls_name": "一般拠点（NPM）",
+    "branch_name": "",
+    "map_status": "-",
+    "activity_unit_code": "",
+    "note": "最初の画像では「M$」、2枚目では「MF$」と読めた。他の行の形式に合う「MF$」を採用 (要確認)"
+  },
+  {
+    "ls_code": "MF1",
+    "ls_name": "東京支店（NPM）",
+    "branch_name": "",
+    "map_status": "LSコード登録済",
+    "activity_unit_code": "13M1",
+    "note": ""
+  },
+  {
+    "ls_code": "MF2",
+    "ls_name": "技術G",
+    "branch_name": "",
+    "map_status": "-",
+    "activity_unit_code": "",
+    "note": ""
+  },
+  {
+    "ls_code": "MF3",
+    "ls_name": "神戸営業所（NPM）",
+    "branch_name": "神戸営業所",
+    "map_status": "LSコード登録済",
+    "activity_unit_code": "15M2",
+    "note": "画像で選択(ハイライト)されていた行。ログイン中のユーザー表示(MF3)と同じ"
+  },
+  {
+    "ls_code": "MF4",
+    "ls_name": "尾道営業所（NPM）",
+    "branch_name": "尾道営業所",
+    "map_status": "LSコード登録済",
+    "activity_unit_code": "16M3",
+    "note": ""
+  },
+  {
+    "ls_code": "MF5",
+    "ls_name": "尾道調色（NPM）",
+    "branch_name": "",
+    "map_status": "-",
+    "activity_unit_code": "",
+    "note": ""
+  },
+  {
+    "ls_code": "MF6",
+    "ls_name": "今治営業所（NPM）",
+    "branch_name": "今治営業所",
+    "map_status": "LSコード登録済",
+    "activity_unit_code": "17M5",
+    "note": ""
+  },
+  {
+    "ls_code": "MF8",
+    "ls_name": "長崎営業所（NPM）",
+    "branch_name": "長崎営業所",
+    "map_status": "LSコード登録済",
+    "activity_unit_code": "18M7",
+    "note": ""
+  },
+  {
+    "ls_code": "MF9",
+    "ls_name": "北九州営業所　NPM",
+    "branch_name": "北九州営業所",
+    "map_status": "LSコード登録済",
+    "activity_unit_code": "18M8",
+    "note": "画像の表記は「（）」なし"
+  },
+  {
+    "ls_code": "MFA",
+    "ls_name": "海外G（NPM神戸）",
+    "branch_name": "",
+    "map_status": "-",
+    "activity_unit_code": "",
+    "note": ""
+  },
+  {
+    "ls_code": "MFJ",
+    "ls_name": "SCM部",
+    "branch_name": "",
+    "map_status": "-",
+    "activity_unit_code": "",
+    "note": ""
+  },
+  {
+    "ls_code": "MFK",
+    "ls_name": "SCM部（ASR）",
+    "branch_name": "",
+    "map_status": "-",
+    "activity_unit_code": "",
+    "note": ""
+  },
+  {
+    "ls_code": "MFL",
+    "ls_name": "SCM部（SGC）",
+    "branch_name": "",
+    "map_status": "-",
+    "activity_unit_code": "",
+    "note": ""
+  },
+  {
+    "ls_code": "MFM",
+    "ls_name": "SCM部（茨木姫路）",
+    "branch_name": "",
+    "map_status": "-",
+    "activity_unit_code": "",
+    "note": ""
+  },
+  {
+    "ls_code": "MFN",
+    "ls_name": "SCM部（茨木柳井）",
+    "branch_name": "",
+    "map_status": "-",
+    "activity_unit_code": "",
+    "note": ""
+  },
+  {
+    "ls_code": "MFP",
+    "ls_name": "SCM部（藤井倉庫）",
+    "branch_name": "",
+    "map_status": "-",
+    "activity_unit_code": "",
+    "note": ""
+  },
+  {
+    "ls_code": "MFQ",
+    "ls_name": "SCM部（門司倉庫）",
+    "branch_name": "",
+    "map_status": "-",
+    "activity_unit_code": "",
+    "note": ""
+  }
+]

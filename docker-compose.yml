@@ -1,0 +1,14 @@
+services:
+  msvr-encore-api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: msvr-encore-api:latest
+    container_name: msvr-encore-api
+    ports:
+      - "7102:7102"
+    environment:
+      API_KEY: ${API_KEY:-changeme}
+    volumes:
+      - ./app/data:/app/app/data
+    restart: unless-stopped

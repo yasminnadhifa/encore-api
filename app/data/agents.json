@@ -1,0 +1,702 @@
+[
+  {
+    "base_code_ls_code": "MF9",
+    "agent_code": "1321",
+    "agent_name": "日本海運（株）福山支店",
+    "agent_phone_no": "",
+    "agent_fax_no": ""
+  },
+  {
+    "base_code_ls_code": "MF9",
+    "agent_code": "1322",
+    "agent_name": "日本産業",
+    "agent_phone_no": "045-461-6855",
+    "agent_fax_no": ""
+  },
+  {
+    "base_code_ls_code": "MF9",
+    "agent_code": "1323",
+    "agent_name": "東洋埠頭　大黒建材センター作業所",
+    "agent_phone_no": "045-504-1529",
+    "agent_fax_no": ""
+  },
+  {
+    "base_code_ls_code": "MF9",
+    "agent_code": "1324",
+    "agent_name": "日新（代理店）安本様",
+    "agent_phone_no": "044-266-8971",
+    "agent_fax_no": ""
+  },
+  {
+    "base_code_ls_code": "MF9",
+    "agent_code": "1325",
+    "agent_name": "ＣＨＩＮＡ　ＯＣＥＡＮ　ＳＨＩＰＰＩＮＧ　ＡＧＥＮＣＹ，　ＱＩＮＧＤＡＯ",
+    "agent_phone_no": "532-82916523",
+    "agent_fax_no": "532-82651555"
+  },
+  {
+    "base_code_ls_code": "MF9",
+    "agent_code": "1326",
+    "agent_name": "Ｒｈｅｎｕｓ　Ｍｉｄｇａｒｄ　Ｇｍｂｈ　＆　Ｃｏ　ＫＧ",
+    "agent_phone_no": "49-4731 810",
+    "agent_fax_no": ""
+  },
+  {
+    "base_code_ls_code": "MF9",
+    "agent_code": "1327",
+    "agent_name": "ＧＰ　ＳＨＩＰＰＩＮＧ",
+    "agent_phone_no": "-1642560013",
+    "agent_fax_no": ""
+  },
+  {
+    "base_code_ls_code": "MF9",
+    "agent_code": "1328",
+    "agent_name": "Ａ．Ｍ．Ｅ．　Ａｔｌａｎｔｉｃ　Ｍａｒｉｎｅ　Ｅｎｔｅｒｐｒｉｓｅｓ",
+    "agent_phone_no": "-5484",
+    "agent_fax_no": "494401914209"
+  },
+  {
+    "base_code_ls_code": "MF9",
+    "agent_code": "1329",
+    "agent_name": "Ｓｈａｎｇｈａｉ　Ｈｕｍａ　Ｕｎｉｔｅｄ　Ｓｈｉｐｐｉｎｇ　Ａｇｅｎｃｙ　Ｌｔｄ",
+    "agent_phone_no": "-2165959492",
+    "agent_fax_no": ""
+  },
+  {
+    "base_code_ls_code": "MF9",
+    "agent_code": "1330",
+    "agent_name": "淺川組運輸株式会社　道津様",
+    "agent_phone_no": "0738-65-1233",
+    "agent_fax_no": ""
+  },
+  {
+    "base_code_ls_code": "MF9",
+    "agent_code": "1331",
+    "agent_name": "ＣＨＩＮＡ　ＯＣＥＡＮ　ＳＨＩＰＰＩＮＧ　ＡＧＥＮＣＹ　ＺＨＯＵＳＨＡＮ　ＣＯ．",
+    "agent_phone_no": "-5802181084",
+    "agent_fax_no": "-5802181645"
+  },
+  {
+    "base_code_ls_code": "MF9",
+    "agent_code": "1332",
+    "agent_name": "丸善昭和運輸株式会社",
+    "agent_phone_no": "0299-93-0288",
+    "agent_fax_no": "0299-93-0289"
+  },
+  {
+    "base_code_ls_code": "MF9",
+    "agent_code": "1333",
+    "agent_name": "ＬＢＨ　ＮＥＴＨＥＲＬＡＮＤＳ　Ｂ．Ｖ．",
+    "agent_phone_no": "31(0)105065000",
+    "agent_fax_no": "31(0)105013400"
+  },
+  {
+    "base_code_ls_code": "MF9",
+    "agent_code": "1334",
+    "agent_name": "境港海陸運送",
+    "agent_phone_no": "0859-42-2124",
+    "agent_fax_no": ""
+  },
+  {
+    "base_code_ls_code": "MF9",
+    "agent_code": "1335",
+    "agent_name": "ＣＨＩＮＡ　ＭＡＲＩＮＥ　ＳＨＩＰＰＩＮＧ　ＡＧＥＮＣＹ　ＴＡＮＧＳＨＡＮ",
+    "agent_phone_no": "86-18903159808",
+    "agent_fax_no": ""
+  },
+  {
+    "base_code_ls_code": "MF9",
+    "agent_code": "1336",
+    "agent_name": "ＮＡＮＴＯＮＧ　ＦＡＲＥＡＳＴ　ＩＮＴ’Ｌ　ＳＨＩＰＰＩＮＧ　ＡＧＥＮＣＹ",
+    "agent_phone_no": "86-51383508112",
+    "agent_fax_no": ""
+  },
+  {
+    "base_code_ls_code": "MF9",
+    "agent_code": "1337",
+    "agent_name": "Ｈａｅ　Ｗａｎｇ　Ｓｈｉｐｐｉｎｇ　Ｃｏ．，Ｌｔｄ．",
+    "agent_phone_no": "-7924456",
+    "agent_fax_no": ""
+  },
+  {
+    "base_code_ls_code": "MF9",
+    "agent_code": "1338",
+    "agent_name": "三ツ輪運輸株式会社",
+    "agent_phone_no": "0154-54-3030",
+    "agent_fax_no": ""
+  },
+  {
+    "base_code_ls_code": "MF9",
+    "agent_code": "1339",
+    "agent_name": "Ｊ．Ｍｕｌｌｅｒ　Ｂｒｅａｋｂｕｌｋ　Ｔｅｒｍｉｎａｌ　ＧｍｂＨ　＆　Ｃｏ．",
+    "agent_phone_no": "-4401914381",
+    "agent_fax_no": ""
+  },
+  {
+    "base_code_ls_code": "MF9",
+    "agent_code": "1340",
+    "agent_name": "ＦＵＺＨＯＵ　ＰＯＲＴ－ＴＯＷＮ　ＩＮＴＥＲＮＡＴＩＯＮＡＬ　ＳＨＩＰＰＩＮＧ",
+    "agent_phone_no": "591-8762-8008",
+    "agent_fax_no": "591-8762-8018"
+  },
+  {
+    "base_code_ls_code": "MF9",
+    "agent_code": "1341",
+    "agent_name": "ＳＨＩＫＡＭＡ　ＫＡＩＵＮ　ＣＯ．，ＬＴＤ．",
+    "agent_phone_no": "0792-33-0482",
+    "agent_fax_no": "0792-34-0975"
+  },
+  {
+    "base_code_ls_code": "MF9",
+    "agent_code": "1342",
+    "agent_name": "ＱＩＮＧＤＡＯ　ＰＯＲＴ　ＩＮＴＥＲ’Ｌ　ＦＲＥＩＧＨＴ　＆　ＬＯＧＩＳＴＩＣＳ",
+    "agent_phone_no": "0532-82988293",
+    "agent_fax_no": ""
+  },
+  {
+    "base_code_ls_code": "MF9",
+    "agent_code": "1343",
+    "agent_name": "ＣＨＩＮＡ　ＭＡＲＩＴＩＭＥ　ＳＨＩＰＰＩＮＧ　ＡＧＥＮＣＹ　ＺＨＵＨＡＩ",
+    "agent_phone_no": "-7563228164",
+    "agent_fax_no": ""
+  },
+  {
+    "base_code_ls_code": "MF9",
+    "agent_code": "1344",
+    "agent_name": "Ｊｈｎａｓｉａ　Ｓｈｉｐｐｉｎｇ　（Ｓ）　Ｐｔｅ　Ｌｔｄ",
+    "agent_phone_no": "-62235857",
+    "agent_fax_no": ""
+  },
+  {
+    "base_code_ls_code": "MF9",
+    "agent_code": "1345",
+    "agent_name": "ＭＥＧＡ　ＳＨＩＰＰＩＮＧ　ＡＧＥＮＣＹ　ＬＴＤ，　ＬＩＡＮＹＵＮＧＡＮＧ",
+    "agent_phone_no": "86-51882238179",
+    "agent_fax_no": ""
+  },
+  {
+    "base_code_ls_code": "MF9",
+    "agent_code": "1346",
+    "agent_name": "ＧＯＹＯ　ＫＡＩＵＮ　ＫＡＩＳＨＡ，ＬＴＤ．　Ｍｒ．ＡＯＫＩ",
+    "agent_phone_no": "052-651-5171",
+    "agent_fax_no": ""
+  },
+  {
+    "base_code_ls_code": "MF9",
+    "agent_code": "1347",
+    "agent_name": "森実運輸株式会社",
+    "agent_phone_no": "0897-32-6119",
+    "agent_fax_no": ""
+  },
+  {
+    "base_code_ls_code": "MF9",
+    "agent_code": "1348",
+    "agent_name": "ＫＥＮＴ　ＳＨＩＰＰＩＮＧ　ＣＨＩＮＡ　ＳＥＲＶＩＣＥ　ＣＯ．，ＬＴＤ．",
+    "agent_phone_no": "-2164438825",
+    "agent_fax_no": ""
+  },
+  {
+    "base_code_ls_code": "MF9",
+    "agent_code": "1349",
+    "agent_name": "ＣＨＩＮＡ　ＭＩＮＭＥＴＡＬＳ　ＳＨＩＰＰＩＮＧ　ＡＧＥＮＣＹ　ＣＯ．，ＬＴＤ．",
+    "agent_phone_no": "-4176143734",
+    "agent_fax_no": "-4176143754"
+  },
+  {
+    "base_code_ls_code": "MF9",
+    "agent_code": "1350",
+    "agent_name": "ＨｅＹｕｅ　Ｉｎｔｅｒｎａｔｉｏｎａｌ　Ｓｈｉｐｐｉｎｇ　Ａｇｅｎｃｙ",
+    "agent_phone_no": "-2133773787",
+    "agent_fax_no": "-2135304572"
+  },
+  {
+    "base_code_ls_code": "MF9",
+    "agent_code": "1351",
+    "agent_name": "門司港運",
+    "agent_phone_no": "093-321-6685",
+    "agent_fax_no": ""
+  },
+  {
+    "base_code_ls_code": "MF9",
+    "agent_code": "1352",
+    "agent_name": "ＮＹＫ　ＧＲＯＵＰ　ＳＯＵＴＨ　ＡＳＩＡ　ＰＴＥ　ＬＴＤ．",
+    "agent_phone_no": "-62908710",
+    "agent_fax_no": ""
+  },
+  {
+    "base_code_ls_code": "MF9",
+    "agent_code": "1353",
+    "agent_name": "ＣＨＩＮＡ　ＯＣＥＡＮ　ＳＨＩＰＰＩＮＧ　ＡＧＥＮＣＹ，　ＨＵＡＮＧＨＵＡ",
+    "agent_phone_no": "-3930",
+    "agent_fax_no": "863175766110"
+  },
+  {
+    "base_code_ls_code": "MF9",
+    "agent_code": "1354",
+    "agent_name": "Ｔｈｙｓｓｅｎｋｒｕｐｐ　Ｖｅｅｒｈａｖｅｎ　Ｂ．Ｖ．",
+    "agent_phone_no": "+31 0181419882",
+    "agent_fax_no": "+31 0181419220"
+  },
+  {
+    "base_code_ls_code": "MF9",
+    "agent_code": "1355",
+    "agent_name": "ＣＨＵＧＯＫＵ　ＫＡＩＵＮ　ＫＡＩＳＨＡ，ＬＴＤ",
+    "agent_phone_no": "0848-22-3141",
+    "agent_fax_no": "0848-23-7419"
+  },
+  {
+    "base_code_ls_code": "MF9",
+    "agent_code": "1356",
+    "agent_name": "ＺＨＡＮＧ　ＪＩＡＧＡＮＧ　ＨＡＩＪＩＥ　ＩＮＴＥＲ’Ｌ　ＳＨＩＰＰＩＮＧ",
+    "agent_phone_no": "86-51258328500",
+    "agent_fax_no": "86-51258328511"
+  },
+  {
+    "base_code_ls_code": "MF9",
+    "agent_code": "1357",
+    "agent_name": "ＱＩＮＧＤＡＯ　ＨＡＩＣＨＥＮ　ＩＮＴＥＲＮＡＴＩＯＮＡＬ　ＬＯＧＩＳＴＩＣＳ",
+    "agent_phone_no": "-16591",
+    "agent_fax_no": "8653282087937"
+  },
+  {
+    "base_code_ls_code": "MF9",
+    "agent_code": "1358",
+    "agent_name": "ＺＨＯＵＳＨＡＮ　ＲＵＩＬＩＡＮ　ＳＨＩＰＰＩＮＧ　ＡＧＥＮＣＹ　ＣＯ．，ＬＴＤ",
+    "agent_phone_no": "-6306",
+    "agent_fax_no": ""
+  },
+  {
+    "base_code_ls_code": "MF9",
+    "agent_code": "1359",
+    "agent_name": "ＳＩＮＧＵＮＩＯＮ　ＡＧＥＮＣＹ　ＰＴＥ　ＬＴＤ．",
+    "agent_phone_no": "-11531",
+    "agent_fax_no": ""
+  },
+  {
+    "base_code_ls_code": "MF9",
+    "agent_code": "1360",
+    "agent_name": "ＰＥＮＡＶＩＣＯ　ＳＨＡＮＧＨＡＩ　Ｍｒ．ＨＥ　ＢＩＮＢＩＮ（ＲＩＣＨＡＲＤ）",
+    "agent_phone_no": "-2163234641",
+    "agent_fax_no": "-2163291433"
+  },
+  {
+    "base_code_ls_code": "MF9",
+    "agent_code": "1361",
+    "agent_name": "Ｃａｎｇ　Ｚｈｏｕ　Ｓｏａｒｉｎｇ　Ｏｃｅａｎ　Ｉｎｔｅｒｎ’ｌｌｏｇｉｓｔｉｃ",
+    "agent_phone_no": "-3175607633",
+    "agent_fax_no": "-3175607633"
+  },
+  {
+    "base_code_ls_code": "MF9",
+    "agent_code": "1362",
+    "agent_name": "東海運　門司営業所",
+    "agent_phone_no": "093-321-1834",
+    "agent_fax_no": ""
+  },
+  {
+    "base_code_ls_code": "MF9",
+    "agent_code": "1363",
+    "agent_name": "東海運　八幡営業所",
+    "agent_phone_no": "093-884-0636",
+    "agent_fax_no": ""
+  },
+  {
+    "base_code_ls_code": "MF9",
+    "agent_code": "1364",
+    "agent_name": "鶴崎海陸運輸株式会社　内航海務Ｇ",
+    "agent_phone_no": "0975-21-1135",
+    "agent_fax_no": ""
+  },
+  {
+    "base_code_ls_code": "MF9",
+    "agent_code": "1365",
+    "agent_name": "日鉄物流",
+    "agent_phone_no": "0975-58-5130",
+    "agent_fax_no": ""
+  },
+  {
+    "base_code_ls_code": "MF9",
+    "agent_code": "1366",
+    "agent_name": "有限会社吉中産業",
+    "agent_phone_no": "093-761-2122",
+    "agent_fax_no": ""
+  },
+  {
+    "base_code_ls_code": "MF9",
+    "agent_code": "1367",
+    "agent_name": "ＧＥＮＥＱ　ＣＯＲＰＯＲＡＴＩＯＮ　ＭＯＪＩ　ＯＦＦＩＣＥ",
+    "agent_phone_no": "093-331-8886",
+    "agent_fax_no": ""
+  },
+  {
+    "base_code_ls_code": "MF9",
+    "agent_code": "1368",
+    "agent_name": "東洋埠頭（株）　川崎支店　大黒　骨材営業所",
+    "agent_phone_no": "045-504-1420",
+    "agent_fax_no": ""
+  },
+  {
+    "base_code_ls_code": "MF9",
+    "agent_code": "1369",
+    "agent_name": "シーゲート　コーポレーション",
+    "agent_phone_no": "093-331-2163",
+    "agent_fax_no": ""
+  },
+  {
+    "base_code_ls_code": "MF9",
+    "agent_code": "1370",
+    "agent_name": "ＭＩＮＧＢＯ　ＢＲＩＧＨＴ　ＦＡＲ　ＥＡＳＴ　ＩＮＴＥＲ’ＬＬ　ＳＨＩＰＰＩＮＧ",
+    "agent_phone_no": "86-57487798173",
+    "agent_fax_no": "86-57487798172"
+  },
+  {
+    "base_code_ls_code": "MF9",
+    "agent_code": "1371",
+    "agent_name": "ＪＰＥＣ　竹原カンパニー",
+    "agent_phone_no": "0846-24-1211",
+    "agent_fax_no": ""
+  },
+  {
+    "base_code_ls_code": "MF9",
+    "agent_code": "1372",
+    "agent_name": "八戸港湾運送株式会社",
+    "agent_phone_no": "0178-29-3114",
+    "agent_fax_no": "0178-29-3119"
+  },
+  {
+    "base_code_ls_code": "MF9",
+    "agent_code": "1373",
+    "agent_name": "大進丸　新納機関長",
+    "agent_phone_no": "080-8384-0913",
+    "agent_fax_no": ""
+  },
+  {
+    "base_code_ls_code": "MF9",
+    "agent_code": "1374",
+    "agent_name": "ＫＯＢＥＬＣＯ　ＬＯＧＩＳＴＩＣＳ，ＬＴＤ．",
+    "agent_phone_no": "079-436-2468",
+    "agent_fax_no": ""
+  },
+  {
+    "base_code_ls_code": "MF9",
+    "agent_code": "1375",
+    "agent_name": "九電産業（株）　苓北事業所",
+    "agent_phone_no": "0969-35-1811",
+    "agent_fax_no": "0969-35-2665"
+  },
+  {
+    "base_code_ls_code": "MF9",
+    "agent_code": "1376",
+    "agent_name": "日本通運（株）川崎海運支店　船舶代理店",
+    "agent_phone_no": "044-288-1343",
+    "agent_fax_no": ""
+  },
+  {
+    "base_code_ls_code": "MF9",
+    "agent_code": "1377",
+    "agent_name": "ＮＩＰＰＯＮ　ＥＸＰＲＥＳＳ　ＣＯ．，ＬＴＤ．　ＳＨＩＢＵＳＨＩ　ＢＲＡＮＣＨ",
+    "agent_phone_no": "81-994-72-1121",
+    "agent_fax_no": "81-994-72-0769"
+  },
+  {
+    "base_code_ls_code": "MF9",
+    "agent_code": "1378",
+    "agent_name": "月星海運",
+    "agent_phone_no": "06-6614-2266",
+    "agent_fax_no": ""
+  },
+  {
+    "base_code_ls_code": "MF9",
+    "agent_code": "1379",
+    "agent_name": "ＮＩＳＳＨＩＮ　ＣＯ．，ＬＴＤ",
+    "agent_phone_no": "066-613-7301",
+    "agent_fax_no": ""
+  },
+  {
+    "base_code_ls_code": "MF9",
+    "agent_code": "1380",
+    "agent_name": "株式会社リンコーコーポレーション",
+    "agent_phone_no": "025-388-1011",
+    "agent_fax_no": ""
+  },
+  {
+    "base_code_ls_code": "MF9",
+    "agent_code": "1381",
+    "agent_name": "造船所に確認",
+    "agent_phone_no": "",
+    "agent_fax_no": ""
+  },
+  {
+    "base_code_ls_code": "MF9",
+    "agent_code": "1382",
+    "agent_name": "松翔丸",
+    "agent_phone_no": "090-5935-4528",
+    "agent_fax_no": ""
+  },
+  {
+    "base_code_ls_code": "MF9",
+    "agent_code": "1383",
+    "agent_name": "第八崎陽丸",
+    "agent_phone_no": "090-8419-8135",
+    "agent_fax_no": ""
+  },
+  {
+    "base_code_ls_code": "MF9",
+    "agent_code": "1384",
+    "agent_name": "宝栄丸　船舶",
+    "agent_phone_no": "090-3022-1553",
+    "agent_fax_no": ""
+  },
+  {
+    "base_code_ls_code": "MF9",
+    "agent_code": "1385",
+    "agent_name": "第７幸翔丸",
+    "agent_phone_no": "090-3022-4304",
+    "agent_fax_no": ""
+  },
+  {
+    "base_code_ls_code": "MF9",
+    "agent_code": "1386",
+    "agent_name": "第五崎陽丸",
+    "agent_phone_no": "090-8663-5712",
+    "agent_fax_no": ""
+  },
+  {
+    "base_code_ls_code": "MF9",
+    "agent_code": "1387",
+    "agent_name": "住金／尼崎",
+    "agent_phone_no": "06-6409-0641",
+    "agent_fax_no": ""
+  },
+  {
+    "base_code_ls_code": "MF9",
+    "agent_code": "1388",
+    "agent_name": "田子の浦埠頭（株）",
+    "agent_phone_no": "0545-33-3106",
+    "agent_fax_no": ""
+  },
+  {
+    "base_code_ls_code": "MF9",
+    "agent_code": "8001",
+    "agent_name": "CHINA OCEAN SHIPPING (DADONG)",
+    "agent_phone_no": "-32200285",
+    "agent_fax_no": ""
+  },
+  {
+    "base_code_ls_code": "MF9",
+    "agent_code": "80000",
+    "agent_name": "Prime Shipping Co.,Ltd.",
+    "agent_phone_no": "-2404723",
+    "agent_fax_no": "-2404727"
+  },
+  {
+    "base_code_ls_code": "MF9",
+    "agent_code": "80001",
+    "agent_name": "CHINA OCEAN SHIPPING AGENCY JIANGYIN",
+    "agent_phone_no": "+(86)510-86841038",
+    "agent_fax_no": ""
+  },
+  {
+    "base_code_ls_code": "MF9",
+    "agent_code": "80002",
+    "agent_name": "HYUNDAI MERCHANT MARINE(S) PTE LTD.",
+    "agent_phone_no": "-11207",
+    "agent_fax_no": "-11222"
+  },
+  {
+    "base_code_ls_code": "MF9",
+    "agent_code": "80003",
+    "agent_name": "PACIFIC MARINE & OFFSHORE PTE LTD.",
+    "agent_phone_no": "-7832",
+    "agent_fax_no": ""
+  },
+  {
+    "base_code_ls_code": "MF9",
+    "agent_code": "80004",
+    "agent_name": "MASAN KOREA TAESUNG SHIPPING CO.,LTD.",
+    "agent_phone_no": "+82-(0)55-246-1064",
+    "agent_fax_no": "+82-(0)55-245-0022"
+  },
+  {
+    "base_code_ls_code": "MF9",
+    "agent_code": "80005",
+    "agent_name": "NGBKOR MARITIME CO.,LTD",
+    "agent_phone_no": "-9253",
+    "agent_fax_no": "-7514"
+  },
+  {
+    "base_code_ls_code": "MF9",
+    "agent_code": "80006",
+    "agent_name": "INCHCAPE SHIPPING SERVICES(S) PTE LTD",
+    "agent_phone_no": "-9247",
+    "agent_fax_no": "-9305"
+  },
+  {
+    "base_code_ls_code": "MF9",
+    "agent_code": "80007",
+    "agent_name": "ZHANGJIAGANG FAREAST INTERNATIONAL S.A.",
+    "agent_phone_no": "-58335704",
+    "agent_fax_no": ""
+  },
+  {
+    "base_code_ls_code": "MF9",
+    "agent_code": "80008",
+    "agent_name": "SANGROK SHIPPING CO.,LTD.",
+    "agent_phone_no": "-2818",
+    "agent_fax_no": "-2822"
+  },
+  {
+    "base_code_ls_code": "MF9",
+    "agent_code": "80009",
+    "agent_name": "NYK GROUP SOUTH ASIA PTE LTD",
+    "agent_phone_no": "-6353",
+    "agent_fax_no": "-13337"
+  },
+  {
+    "base_code_ls_code": "MF9",
+    "agent_code": "80010",
+    "agent_name": "CHINA OCEAN SHIPPING (DADONG)",
+    "agent_phone_no": "-32200285",
+    "agent_fax_no": ""
+  },
+  {
+    "base_code_ls_code": "MF9",
+    "agent_code": "80011",
+    "agent_name": "DAITO CORPORATION CHIBA SHIPPING AGENCY",
+    "agent_phone_no": "043-238-5111",
+    "agent_fax_no": "043-238-5125"
+  },
+  {
+    "base_code_ls_code": "MF9",
+    "agent_code": "80012",
+    "agent_name": "CHINA MARINE SHIPPING AGENCY SHANDONG Co",
+    "agent_phone_no": "-82898295",
+    "agent_fax_no": "-828978613"
+  },
+  {
+    "base_code_ls_code": "MF9",
+    "agent_code": "80013",
+    "agent_name": "ANＴON, MARTIN (SHIPPING) S.L.SHIP AGENTS",
+    "agent_phone_no": "-2462",
+    "agent_fax_no": ""
+  },
+  {
+    "base_code_ls_code": "MF9",
+    "agent_code": "80014",
+    "agent_name": "LINK SHIPPING (AGENCY) SHANGHAI",
+    "agent_phone_no": "-65950048",
+    "agent_fax_no": "-65952535"
+  },
+  {
+    "base_code_ls_code": "MF9",
+    "agent_code": "80015",
+    "agent_name": "MOL (Asia Oceana) Pte.Ltd.",
+    "agent_phone_no": "-12994",
+    "agent_fax_no": ""
+  },
+  {
+    "base_code_ls_code": "MF9",
+    "agent_code": "80016",
+    "agent_name": "Zhoushan Ruilian Shipping Agency",
+    "agent_phone_no": "-2046102",
+    "agent_fax_no": ""
+  },
+  {
+    "base_code_ls_code": "MF9",
+    "agent_code": "80017",
+    "agent_name": "Zhangjiagang Mingyang Shipping Agency",
+    "agent_phone_no": "-35027731",
+    "agent_fax_no": ""
+  },
+  {
+    "base_code_ls_code": "MF9",
+    "agent_code": "80018",
+    "agent_name": "Yingkou Harbor International Shipping",
+    "agent_phone_no": "-6143686",
+    "agent_fax_no": ""
+  },
+  {
+    "base_code_ls_code": "MF9",
+    "agent_code": "80019",
+    "agent_name": "CHINA SAILING(TANGSHAN)INTERN'L SHIPPING",
+    "agent_phone_no": "-3196187",
+    "agent_fax_no": "-3196207"
+  },
+  {
+    "base_code_ls_code": "MF9",
+    "agent_code": "80020",
+    "agent_name": "NANTONG MINGYANG SHIPPING AGENCY",
+    "agent_phone_no": "-53998476",
+    "agent_fax_no": "-53998478"
+  },
+  {
+    "base_code_ls_code": "MF9",
+    "agent_code": "80021",
+    "agent_name": "JFE LOGISTICS CORPORATION",
+    "agent_phone_no": "084-941-0535",
+    "agent_fax_no": "084-943-1104"
+  },
+  {
+    "base_code_ls_code": "MF9",
+    "agent_code": "80022",
+    "agent_name": "QINGDAO YI SEA YI LAND LOGISTICS CO.,LTD",
+    "agent_phone_no": "+86-(0)532-80990528",
+    "agent_fax_no": "+86-(0)532-80990528"
+  },
+  {
+    "base_code_ls_code": "MF9",
+    "agent_code": "80023",
+    "agent_name": "GLORY SHIPPING AGENCY CORP",
+    "agent_phone_no": "-11585",
+    "agent_fax_no": ""
+  },
+  {
+    "base_code_ls_code": "MF9",
+    "agent_code": "80024",
+    "agent_name": "Singapore Agency The China Navigation Co",
+    "agent_phone_no": "-12643",
+    "agent_fax_no": ""
+  },
+  {
+    "base_code_ls_code": "MF9",
+    "agent_code": "80025",
+    "agent_name": "Vertom Agencies Ghent BVBA",
+    "agent_phone_no": "-445",
+    "agent_fax_no": "-383"
+  },
+  {
+    "base_code_ls_code": "MF9",
+    "agent_code": "80026",
+    "agent_name": "CHINA OCEAN SHIPPING AGENCY RIZHAO CO.,L",
+    "agent_phone_no": "-8329823",
+    "agent_fax_no": "-8331663"
+  },
+  {
+    "base_code_ls_code": "MF9",
+    "agent_code": "80027",
+    "agent_name": "CARGILL B.V.",
+    "agent_phone_no": "-7319",
+    "agent_fax_no": ""
+  },
+  {
+    "base_code_ls_code": "MF9",
+    "agent_code": "80028",
+    "agent_name": "TAICANG MINGCHENG INTERNATIONAL SHIPPING",
+    "agent_phone_no": "-33012352",
+    "agent_fax_no": "-33012351"
+  },
+  {
+    "base_code_ls_code": "MF9",
+    "agent_code": "80029",
+    "agent_name": "BRANDON STITT OPERATIONS REPRESENTATIVE",
+    "agent_phone_no": "1-912-644-7151",
+    "agent_fax_no": ""
+  },
+  {
+    "base_code_ls_code": "MF9",
+    "agent_code": "80030",
+    "agent_name": "ZHOUSHAN VICTORY SHIPPING AGENCY CO.,LTD",
+    "agent_phone_no": "86-580-2046969",
+    "agent_fax_no": "86-580-2045533"
+  }
+]
