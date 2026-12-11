@@ -4,104 +4,375 @@
     "product_name": "ニッポン　Ｅ－マリン　プライマー　ガルバ　　　　ホワイト　塗料液",
     "pack_size": "18K",
     "shipping_instruction": "メーカー直送",
-    "shipping_source": "ＮＰ　大阪"
+    "shipping_source": "ＮＰ　大阪",
+    "note_added_for_sample": ""
   },
   {
     "product_code": "EEM342",
     "product_name": "ニッポン　Ｅ－マリン　プライマー　ガルバ　　　　硬化剤",
     "pack_size": "2K",
     "shipping_instruction": "メーカー直送",
-    "shipping_source": "ＮＰ　大阪"
+    "shipping_source": "ＮＰ　大阪",
+    "note_added_for_sample": ""
   },
   {
     "product_code": "EEM574",
     "product_name": "ＮＯＡ　Ａ／Ｃ　２　グレー　塗料液　Ｈ",
     "pack_size": "17.4K",
     "shipping_instruction": "他ＬＳ出荷",
-    "shipping_source": "ＳＣＭ部（ＡＳＲ）"
+    "shipping_source": "ＳＣＭ部（ＡＳＲ）",
+    "note_added_for_sample": ""
   },
   {
     "product_code": "EEM576",
     "product_name": "ＮＯＡ　Ａ／Ｃ　２　硬化剤　Ｈ",
     "pack_size": "2.6K",
     "shipping_instruction": "他ＬＳ出荷",
-    "shipping_source": "ＳＣＭ部（ＡＳＲ）"
+    "shipping_source": "ＳＣＭ部（ＡＳＲ）",
+    "note_added_for_sample": ""
   },
   {
     "product_code": "RFG087",
     "product_name": "マッシヴ　ネオ　赤",
     "pack_size": "20K",
     "shipping_instruction": "他ＬＳ出荷",
-    "shipping_source": "ＳＣＭ部"
+    "shipping_source": "ＳＣＭ部",
+    "note_added_for_sample": ""
   },
   {
     "product_code": "TXX20400",
     "product_name": "Ｎ　エポキシ　シンナー",
     "pack_size": "16L",
     "shipping_instruction": "メーカー直送",
-    "shipping_source": "ＮＰ　大阪"
+    "shipping_source": "ＮＰ　大阪",
+    "note_added_for_sample": ""
   },
   {
     "product_code": "TXT032",
     "product_name": "ウナギ　シンナー",
     "pack_size": "16L",
     "shipping_instruction": "メーカー直送",
-    "shipping_source": "ＮＰ　大阪"
+    "shipping_source": "ＮＰ　大阪",
+    "note_added_for_sample": ""
   },
   {
     "product_code": "EEM574",
     "product_name": "ＮＯＡ　Ａ／Ｃ　２　グレー　塗料液　Ｈ",
     "pack_size": "17.4K",
     "shipping_instruction": "他ＬＳ出荷",
-    "shipping_source": "ＳＣＭ部（ＡＳＲ）"
+    "shipping_source": "ＳＣＭ部（ＡＳＲ）",
+    "note_added_for_sample": ""
   },
   {
     "product_code": "EEM576",
     "product_name": "ＮＯＡ　Ａ／Ｃ　２　硬化剤　Ｈ",
     "pack_size": "2.6K",
     "shipping_instruction": "他ＬＳ出荷",
-    "shipping_source": "ＳＣＭ部（ＡＳＲ）"
+    "shipping_source": "ＳＣＭ部（ＡＳＲ）",
+    "note_added_for_sample": ""
   },
   {
     "product_code": "SDA361",
     "product_name": "アクアテラス　６０００　ブラウン",
     "pack_size": "15K",
     "shipping_instruction": "他ＬＳ出荷",
-    "shipping_source": "神戸営業所（ＮＰＭ）"
+    "shipping_source": "神戸営業所（ＮＰＭ）",
+    "note_added_for_sample": ""
   },
   {
     "product_code": "RGM10",
     "product_name": "ニッポン　Ａ－マリン　フイニツシユ　ミツビシシテイ　４９３　２．５Ｙ９／５",
     "pack_size": "18K",
     "shipping_instruction": "調色受注",
-    "shipping_source": "尾道ＳＳ"
+    "shipping_source": "尾道ＳＳ",
+    "note_added_for_sample": ""
   },
   {
     "product_code": "TXX940",
     "product_name": "ニッペ　アクリル　シンナー　Ｍ",
     "pack_size": "16L",
     "shipping_instruction": "自ＬＳ出荷",
-    "shipping_source": "九州倉庫"
+    "shipping_source": "九州倉庫",
+    "note_added_for_sample": ""
   },
   {
     "product_code": "EAA063",
     "product_name": "ネオガード　１００　グレー　Ｎ－６.０　塗料液",
     "pack_size": "17K",
     "shipping_instruction": "メーカー直送",
-    "shipping_source": "ＮＰ　大阪"
+    "shipping_source": "ＮＰ　大阪",
+    "note_added_for_sample": ""
   },
   {
     "product_code": "EAA064",
     "product_name": "ネオガード　１００　硬化剤",
     "pack_size": "3K",
     "shipping_instruction": "メーカー直送",
-    "shipping_source": "ＮＰ　大阪"
+    "shipping_source": "ＮＰ　大阪",
+    "note_added_for_sample": ""
   },
   {
     "product_code": "RXG014",
     "product_name": "テツゾール　６００エコ　シルバー",
     "pack_size": "4K",
     "shipping_instruction": "メーカー直送",
-    "shipping_source": "ＮＰ　大阪"
+    "shipping_source": "ＮＰ　大阪",
+    "note_added_for_sample": ""
+  },
+  {
+    "product_code": "SDA314",
+    "product_name": "エコロフレックス　ＦＲＰ　ブルー",
+    "pack_size": "4K",
+    "shipping_instruction": "調色受注",
+    "shipping_source": "尾道ＳＳ",
+    "note_added_for_sample": "2026/12/10 追加: ENCORE注文明細登録画面(Entry No. 0000355870)から転記。品名は画面表示のまま。"
+  },
+  {
+    "product_code": "RUM02114",
+    "product_name": "ＰＵ　マイテイラツク　Ｍ　シロ　トリヨウエキ",
+    "pack_size": "15.75K",
+    "shipping_instruction": "他ＬＳ出荷",
+    "shipping_source": "ＳＣＭ部（藤井 倉庫）",
+    "note_added_for_sample": "2026/12/10 追加: ENCORE注文明細登録画面(Entry No. 0000355974)から転記。品名は画面表示のまま。"
+  },
+  {
+    "product_code": "RUM0M000",
+    "product_name": "ＰＵ　マイテイラツク　Ｍ　コウカサ゛イ",
+    "pack_size": "2.25K",
+    "shipping_instruction": "他ＬＳ出荷",
+    "shipping_source": "ＳＣＭ部（藤井 倉庫）",
+    "note_added_for_sample": "2026/12/10 追加: ENCORE注文明細登録画面(Entry No. 0000355974)から転記。品名は画面表示のまま。"
+  },
+  {
+    "product_code": "TXU02112",
+    "product_name": "ポリウレ　マイティラック　Ｍ　シンナー",
+    "pack_size": "16L",
+    "shipping_instruction": "自ＬＳ出荷",
+    "shipping_source": "北海道倉庫",
+    "note_added_for_sample": "2026/12/10 追加: ENCORE注文明細登録画面(Entry No. 0000355974)から転記。品名は画面表示のまま。"
+  },
+  {
+    "product_code": "EAC1200R",
+    "product_name": "Ｎ　エポキシフィニッシュ　　　　　　　　　　　　５３５　２．５ Ｇ７／２　塗料液Ｍ",
+    "pack_size": "12.8L",
+    "shipping_instruction": "調色受注",
+    "shipping_source": "尾道ＳＳ",
+    "note_added_for_sample": "2026/12/10 追加: ENCORE注文明細登録画面(Entry No. 0000355982)から転記。品名は画面表示のまま。"
+  },
+  {
+    "product_code": "EAC015",
+    "product_name": "Ｎ　エホ゜キシフイニツシユ　コウカサ゛イ　Ｍ",
+    "pack_size": "3.2L",
+    "shipping_instruction": "調色受注",
+    "shipping_source": "-",
+    "note_added_for_sample": "2026/12/10 追加: ENCORE注文明細登録画面(Entry No. 0000355982)から転記。品名は画面表示のまま。"
+  },
+  {
+    "product_code": "RGM079",
+    "product_name": "ニッポン　Ａ－マリン　フィニッシュ　　　　　　　ホワイト",
+    "pack_size": "18K",
+    "shipping_instruction": "メーカー直送",
+    "shipping_source": "ＮＰ　東京",
+    "note_added_for_sample": "2026/12/10 追加: ENCORE注文明細登録画面(Entry No. 0000355982)から転記。品名は画面表示のまま。"
+  },
+  {
+    "product_code": "EAA090",
+    "product_name": "ネオガード　スパイク　５０５　グリーン　塗料液Ｌ",
+    "pack_size": "3.64K",
+    "shipping_instruction": "調色受注",
+    "shipping_source": "尾道ＳＳ",
+    "note_added_for_sample": "2026/12/10 追加: ENCORE注文明細登録画面(注文明細登録処理 3.pdf)から転記。品名は画面表示のまま。"
+  },
+  {
+    "product_code": "EAA095",
+    "product_name": "ネオガード　スパイク　硬化剤",
+    "pack_size": "0.36K",
+    "shipping_instruction": "他ＬＳ出荷",
+    "shipping_source": "尾道調色（ＮＰ Ｍ）",
+    "note_added_for_sample": "2026/12/10 追加: ENCORE注文明細登録画面(注文明細登録処理 3.pdf)から転記。品名は画面表示のまま。"
+  },
+  {
+    "product_code": "EAC057",
+    "product_name": "ニッペ　エポキシフィニッシュ　４４５　　　　　　レッドオキサイド　塗料液　Ｍ",
+    "pack_size": "12.8L",
+    "shipping_instruction": "メーカー直送",
+    "shipping_source": "ＮＰ　東京",
+    "note_added_for_sample": "2026/12/10 追加: ENCORE注文明細登録画面(Entry No. 0000356156)から転記。品名は画面表示のまま(PDFの折り返しによる空白は除去)。"
+  },
+  {
+    "product_code": "EAC24006",
+    "product_name": "Ｎ　エポキシフィニッシュ　３５５　ＳＩＧＮＡＬ　ＹＥＬＬＯＷ　 塗料液Ｍ",
+    "pack_size": "12.8L",
+    "shipping_instruction": "調色受注",
+    "shipping_source": "尾道ＳＳ",
+    "note_added_for_sample": "2026/12/10 追加: ENCORE注文明細登録画面(Entry No. 0000356156)から転記。品名は画面表示のまま(PDFの折り返しによる空白は除去)。"
+  },
+  {
+    "product_code": "EAC25001",
+    "product_name": "Ｎ　エポキシフィニッシュ　５０５　２．５Ｇ３／５塗料液Ｍ",
+    "pack_size": "12.8L",
+    "shipping_instruction": "調色受注",
+    "shipping_source": "尾道ＳＳ",
+    "note_added_for_sample": "2026/12/10 追加: ENCORE注文明細登録画面(Entry No. 0000356156)から転記。品名は画面表示のまま(PDFの折り返しによる空白は除去)。"
+  },
+  {
+    "product_code": "AFA027",
+    "product_name": "ＣＲ　マリン　フィニッシュ　３５５　　　　　　　シグナルイエロー",
+    "pack_size": "4K",
+    "shipping_instruction": "自ＬＳ出荷",
+    "shipping_source": "内山倉庫",
+    "note_added_for_sample": "2026/12/10 追加: ENCORE注文明細登録画面(Entry No. 0000356156)から転記。品名は画面表示のまま(PDFの折り返しによる空白は除去)。"
+  },
+  {
+    "product_code": "RGM122",
+    "product_name": "ニッポン　Ａ－マリン　フィニッシュ　　　　　　　８３７　ブルー",
+    "pack_size": "18K",
+    "shipping_instruction": "メーカー直送",
+    "shipping_source": "ＮＰ　東京",
+    "note_added_for_sample": "2026/12/10 追加: ENCORE注文明細登録画面(Entry No. 0000356151)から転記。品名は画面表示のまま(PDFの折り返しによる空白は除去)。"
+  },
+  {
+    "product_code": "RGM117",
+    "product_name": "ニッポン　Ａ－マリン　フィニッシュ　５０５　　　グリーン",
+    "pack_size": "18K",
+    "shipping_instruction": "自ＬＳ出荷",
+    "shipping_source": "内山倉庫",
+    "note_added_for_sample": "2026/12/10 追加: ENCORE注文明細登録画面(Entry No. 0000356151)から転記。品名は画面表示のまま(PDFの折り返しによる空白は除去)。"
+  },
+  {
+    "product_code": "RGM16138",
+    "product_name": "ニッポン　Ａ－マリンフィニッシュ　２５７　　　　７．５ＹＲ７．５／１６",
+    "pack_size": "18K",
+    "shipping_instruction": "調色受注",
+    "shipping_source": "尾道ＳＳ",
+    "note_added_for_sample": "2026/12/10 追加: ENCORE注文明細登録画面(Entry No. 0000356151)から転記。品名は画面表示のまま(PDFの折り返しによる空白は除去)。"
+  },
+  {
+    "product_code": "SDB102",
+    "product_name": "エコロフレックス　ＳＰＣ７００　チェリーＶ",
+    "pack_size": "20K",
+    "shipping_instruction": "他ＬＳ出荷",
+    "shipping_source": "ＳＣＭ部（茨木 柳井）",
+    "note_added_for_sample": "2026/12/10 追加: ENCORE注文明細登録画面(Entry No. 0000356144)から転記。品名は画面表示のまま(PDFの折り返しによる空白は除去)。"
+  },
+  {
+    "product_code": "RGM1200P",
+    "product_name": "ニッポン　Ａ－マリンフィニッシュ　　　　　　　　７４６　１０Ｂ ５／１０",
+    "pack_size": "18K",
+    "shipping_instruction": "調色受注",
+    "shipping_source": "尾道ＳＳ",
+    "note_added_for_sample": "2026/12/10 追加: ENCORE注文明細登録画面(Entry No. 0000356144)から転記。品名は画面表示のまま(PDFの折り返しによる空白は除去)。"
+  },
+  {
+    "product_code": "RVM002",
+    "product_name": "ユニプライム　Ａ／Ｃ　シルバー",
+    "pack_size": "18K",
+    "shipping_instruction": "メーカー直送",
+    "shipping_source": "ＮＰ　東京",
+    "note_added_for_sample": "2026/12/10 追加: ENCORE注文明細登録画面(Entry No. 0000356144)から転記。品名は画面表示のまま(PDFの折り返しによる空白は除去)。"
+  },
+  {
+    "product_code": "EEM587",
+    "product_name": "ＮＩＰＰＯＮ　Ｅ－ＭＡＲＩＮＥ　Ａ／Ｃ　　　　　グレー　塗料液",
+    "pack_size": "17.6K",
+    "shipping_instruction": "他ＬＳ出荷",
+    "shipping_source": "ＳＣＭ部（ＡＳＲ）",
+    "note_added_for_sample": "2026/12/10 追加: ENCORE注文明細登録画面(Entry No. 0000356144)から転記。品名は画面表示のまま(PDFの折り返しによる空白は除去)。"
+  },
+  {
+    "product_code": "EEM591",
+    "product_name": "ＮＩＰＰＯＮ　Ｅ－ＭＡＲＩＮＥ　Ａ／Ｃ　ＬＴ　　硬化剤",
+    "pack_size": "2.4K",
+    "shipping_instruction": "他ＬＳ出荷",
+    "shipping_source": "ＳＣＭ部（ＡＳＲ）",
+    "note_added_for_sample": "2026/12/10 追加: ENCORE注文明細登録画面(Entry No. 0000356144)から転記。品名は画面表示のまま(PDFの折り返しによる空白は除去)。"
+  },
+  {
+    "product_code": "TXT030",
+    "product_name": "エコロフレツクス　シンナー",
+    "pack_size": "16L",
+    "shipping_instruction": "メーカー直送",
+    "shipping_source": "ＮＰ　東京",
+    "note_added_for_sample": "2026/12/10 追加: ENCORE注文明細登録画面(Entry No. 0000356144)から転記。品名は画面表示のまま(PDFの折り返しによる空白は除去)。"
+  },
+  {
+    "product_code": "RGM12025",
+    "product_name": "ニッポン　Ａ－マリン　フィニッシュ　　　　　　　５５４　　５Ｇ ５．５／８",
+    "pack_size": "18K",
+    "shipping_instruction": "調色受注",
+    "shipping_source": "尾道ＳＳ",
+    "note_added_for_sample": "2026/12/10 追加: ENCORE注文明細登録画面(Entry No. 0000356144)から転記。品名は画面表示のまま(PDFの折り返しによる空白は除去)。"
+  },
+  {
+    "product_code": "SDA374",
+    "product_name": "シーチェストガード　レッド",
+    "pack_size": "20K",
+    "shipping_instruction": "メーカー直送",
+    "shipping_source": "ＮＰ　東京",
+    "note_added_for_sample": "2026/12/10 追加: ENCORE注文明細登録画面(Entry No. 0000356144)から転記。品名は画面表示のまま(PDFの折り返しによる空白は除去)。"
+  },
+  {
+    "product_code": "RXG011",
+    "product_name": "テツゾール　５００エコ　シルバー",
+    "pack_size": "16K",
+    "shipping_instruction": "メーカー直送",
+    "shipping_source": "ＮＰ　東京",
+    "note_added_for_sample": "2026/12/10 追加: ENCORE注文明細登録画面(Entry No. 0000356203)から転記。品名は画面表示のまま。"
+  },
+  {
+    "product_code": "RXG013",
+    "product_name": "テツゾール　Ｐ－５００エコ　グレー",
+    "pack_size": "16K",
+    "shipping_instruction": "メーカー直送",
+    "shipping_source": "ＮＰ　東京",
+    "note_added_for_sample": "2026/12/10 追加: ENCORE注文明細登録画面(Entry No. 0000356203)から転記。品名は画面表示のまま。"
+  },
+  {
+    "product_code": "TXD017",
+    "product_name": "テツゾール　専用シンナー",
+    "pack_size": "16L",
+    "shipping_instruction": "メーカー直送",
+    "shipping_source": "ＮＰ　東京",
+    "note_added_for_sample": "2026/12/10 追加: ENCORE注文明細登録画面(Entry No. 0000356203)から転記。同じコードの行が2回あり、出荷指示は1行目(メーカー直送/ＮＰ　東京)を記載。もう1行は 自ＬＳ出荷 / 内山倉庫。"
+  },
+  {
+    "product_code": "RGM040",
+    "product_name": "ニッペ　ＦＲＰマリン　モスグリーン",
+    "pack_size": "2K",
+    "shipping_instruction": "他ＬＳ出荷",
+    "shipping_source": "ＳＣＭ部",
+    "note_added_for_sample": "2026/12/10 追加: ENCORE注文明細登録画面(Entry No. 0000355968)から転記。品名は画面表示のまま。"
+  },
+  {
+    "product_code": "RGM043",
+    "product_name": "ニッペ　ＦＲＰマリン　グラスグリーン",
+    "pack_size": "4K",
+    "shipping_instruction": "他ＬＳ出荷",
+    "shipping_source": "ＳＣＭ部",
+    "note_added_for_sample": "2026/12/10 追加: ENCORE注文明細登録画面(Entry No. 0000355968)から転記。品名は画面表示のまま。"
+  },
+  {
+    "product_code": "SDC015",
+    "product_name": "うなぎ塗料一番　レツト゛",
+    "pack_size": "2K",
+    "shipping_instruction": "メーカー直送",
+    "shipping_source": "ＮＰ　東京",
+    "note_added_for_sample": "2026/12/10 追加: ENCORE注文明細登録画面(Entry No. 0000355968)から転記。品名は画面表示のまま。"
+  },
+  {
+    "product_code": "TXT032",
+    "product_name": "ウナキ゛　シンナー",
+    "pack_size": "1L",
+    "shipping_instruction": "メーカー直送",
+    "shipping_source": "ＮＰ　東京",
+    "note_added_for_sample": "2026/12/10 追加: ENCORE注文明細登録画面(Entry No. 0000355968)から転記。品名は画面表示のまま。 同じコードの16L品(行9)とは容量が異なる別行。"
+  },
+  {
+    "product_code": "TXT032",
+    "product_name": "ウナキ゛　シンナー",
+    "pack_size": "400ML",
+    "shipping_instruction": "メーカー直送",
+    "shipping_source": "ＮＰ　東京",
+    "note_added_for_sample": "2026/12/10 追加: ENCORE注文明細登録画面(Entry No. 0000355968)から転記。品名は画面表示のまま。 同じコードの16L品(行9)とは容量が異なる別行。"
   }
 ]
