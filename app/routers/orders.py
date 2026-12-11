@@ -31,7 +31,7 @@ class Order(BaseModel):
     received_fax_no: str | None = None
     activity_code: str
     sales_type: str | None = None
-    final_delivery_date: str = Field(pattern=DATE)
+    final_delivery_date: str | None = Field(default=None, pattern=DATE)
     outsourcing_type: str = "0"
     requested_ls_code: str | None = None
     customer_code: str
