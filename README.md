@@ -21,6 +21,8 @@ All endpoints require an `X-API-Key` header (`API_KEY` env, default `changeme`).
 
 The Japan team has not shared their API yet, so this mock does not invent any filter or matching rule. Each endpoint returns the sheet as it is, paged with `skip` and `limit` (default 1000, max 5000). Field names are the sheet's English headers in snake_case. All matching is done by DMM on its side, so only the URL and DMM's `fieldMap` change when the real API arrives.
 
+`GET /customers` also takes `company_name` and `ship_to_name`, to try out picking a customer from past orders (sheet Order Reg History Master, served as `/order-history`). With either filter it returns, in this order: customers of that company that past orders shipped to that ship-to, else every customer of that company, else every customer. Names are compared after NFKC normalization and without 株式会社 / 有限会社 / (株) / (有) and spaces. This is a sample, not a rule from the Japan team.
+
 ## Order registration
 
 | Method | Path | Purpose |

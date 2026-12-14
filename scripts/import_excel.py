@@ -14,6 +14,7 @@ SHEETS = {
     "Activity Unit LS Branch Map": ("activity_units.json", 1, 3, "Activity Unit Code"),
     "Agent Master": ("agents.json", 1, 3, None),
     "LS List": ("ls.json", 4, 5, "LSコード"),
+    "Order Reg History Master": ("order_history.json", 1, 3, "Customer Code"),
 }
 
 LS_KEYS = {
