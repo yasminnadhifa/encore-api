@@ -72,6 +72,15 @@ def bigrams(text: str) -> set[str]:
     return {text[i: i + 2] for i in range(len(text) - 1)}
 
 
+def most_similar(rows: list[dict], field: str, name: str | None, top: int) -> list[dict] | None:
+    query = bigrams(kana_key(name))
+    if not query:
+        return None
+    scored = [(len(query & bigrams(kana_key(r.get(field)))) / len(query), r) for r in rows]
+    ranked = sorted((s for s in scored if s[0] > 0), key=lambda s: s[0], reverse=True)
+    return [r for _, r in ranked[:top]]
+
+
 @router.get("/products", tags=["products"], name="get_products")
 def get_products(
     skip: int = Query(0, ge=0),
@@ -80,14 +89,22 @@ def get_products(
     top: int = Query(20, ge=1, le=200),
 ):
     products = read_json("products.json")
-    query = bigrams(kana_key(product_name))
-    if not query:
-        return products[skip: skip + limit]
-    scored = [(len(query & bigrams(kana_key(p.get("product_name")))) / len(query), p) for p in products]
-    ranked = sorted((s for s in scored if s[0] > 0), key=lambda s: s[0], reverse=True)
-    return [p for _, p in ranked[:top]]
+    found = most_similar(products, "product_name", product_name, top)
+    return products[skip: skip + limit] if found is None else found
+
+
+@router.get("/vessels", tags=["vessels"], name="get_vessels")
+def get_vessels(
+    skip: int = Query(0, ge=0),
+    limit: int = Query(1000, ge=1, le=5000),
+    vessel_name: str | None = None,
+    top: int = Query(20, ge=1, le=200),
+):
+    vessels = read_json("vessels.json")
+    found = most_similar(vessels, "vessel_name_display", vessel_name, top)
+    return vessels[skip: skip + limit] if found is None else found
 
 
 for _name, _file in MASTERS.items():
-    if _name not in ("customers", "products"):
+    if _name not in ("customers", "products", "vessels"):
         add_route(_name, _file)

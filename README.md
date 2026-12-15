@@ -23,7 +23,7 @@ The Japan team has not shared their API yet, so this mock does not invent any fi
 
 `GET /customers` also takes `company_name` and `ship_to_name`, to try out picking a customer from past orders (sheet Order Reg History Master, served as `/order-history`). With either filter it returns, in this order: customers of that company that past orders shipped to that ship-to, else every customer of that company, else every customer. Names are compared after NFKC normalization and without 株式会社 / 有限会社 / (株) / (有) and spaces. This is a sample, not a rule from the Japan team.
 
-`GET /products` also takes `product_name` (and `top`, default 20). It returns the products whose names look most like it, best first, so DMM can let the AI pick using the pack size. Names are compared as character pairs after NFKC normalization, with hiragana turned into katakana, small kana into full size, and spaces and voicing marks removed. This is a sample, not a rule from the Japan team.
+`GET /products` takes `product_name` and `GET /vessels` takes `vessel_name` (both also take `top`, default 20). They return the rows whose names look most like it, best first, so DMM can let the AI pick (for products, using the pack size too). Names are compared as character pairs after NFKC normalization, with hiragana turned into katakana, small kana into full size, and spaces and voicing marks removed. This is a sample, not a rule from the Japan team.
 
 ## Order registration
 
