@@ -86,9 +86,12 @@ def get_products(
     skip: int = Query(0, ge=0),
     limit: int = Query(1000, ge=1, le=5000),
     product_name: str | None = None,
+    product_code: str | None = None,
     top: int = Query(20, ge=1, le=200),
 ):
     products = read_json("products.json")
+    if product_code:
+        return [p for p in products if kana_key(p.get("product_code")) == kana_key(product_code)]
     found = most_similar(products, "product_name", product_name, top)
     return products[skip: skip + limit] if found is None else found
 
