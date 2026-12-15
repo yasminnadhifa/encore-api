@@ -26281,7 +26281,7 @@
     "location_type_code": "3B",
     "location_type_name": "市区町村",
     "intra_prefecture_class": "C",
-    "freight_collection_class_code": "1",
+    "freight_collection_class_code": "1", 
     "freight_collection_class_name": "直送運賃",
     "hazardous_goods_transport_class_code": "",
     "hazardous_goods_transport_class_name": "",

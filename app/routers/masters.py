@@ -58,6 +58,36 @@ def get_customers(
     return past or named or customers
 
 
+HIRAGANA = {c: c + 0x60 for c in range(0x3041, 0x3097)}
+SMALL_KANA = str.maketrans("ァィゥェォッャュョヮ", "アイウエオツヤユヨワ")
+
+
+def kana_key(value: str | None) -> str:
+    text = unicodedata.normalize("NFKC", value or "").upper()
+    text = unicodedata.normalize("NFD", text.translate(HIRAGANA).translate(SMALL_KANA))
+    return re.sub(r"[\s゙゚゛゜ﾞﾟ]", "", text)
+
+
+def bigrams(text: str) -> set[str]:
+    return {text[i: i + 2] for i in range(len(text) - 1)}
+
+
+@router.get("/products", tags=["products"], name="get_products")
+def get_products(
+    skip: int = Query(0, ge=0),
+    limit: int = Query(1000, ge=1, le=5000),
+    product_name: str | None = None,
+    top: int = Query(20, ge=1, le=200),
+):
+    products = read_json("products.json")
+    query = bigrams(kana_key(product_name))
+    if not query:
+        return products[skip: skip + limit]
+    scored = [(len(query & bigrams(kana_key(p.get("product_name")))) / len(query), p) for p in products]
+    ranked = sorted((s for s in scored if s[0] > 0), key=lambda s: s[0], reverse=True)
+    return [p for _, p in ranked[:top]]
+
+
 for _name, _file in MASTERS.items():
-    if _name != "customers":
+    if _name not in ("customers", "products"):
         add_route(_name, _file)
