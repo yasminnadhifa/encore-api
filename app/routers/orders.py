@@ -74,25 +74,23 @@ def next_sequence() -> int:
 def create_order(order: Order):
     activity = find("activity_units.json", "activity_unit_code", order.activity_code)
     customer = find("customers.json", "customer_code_np_encore", order.customer_code)
-    vessel = find("vessels.json", "vessel_code", order.vessel_code)
+    vessel = find("vessels.json", "vessel_code", order.vessel_code) or {}
     destination = find("ship_to.json", "ship_to_code", order.destination_code)
     final_destination = find("ship_to.json", "ship_to_code", order.final_delivery_code or order.destination_code)
     agent = find("agents.json", "agent_code", order.agent_code)
-    products = [find("products.json", "product_code", line.item_code) for line in order.lines]
+    products = [find("products.json", "product_code", line.item_code) or {} for line in order.lines]
 
     errors = [
         f"{field} '{value}' not found"
         for ok, field, value in [
             (activity, "activity_code", order.activity_code),
             (customer, "customer_code", order.customer_code),
-            (vessel, "vessel_code", order.vessel_code),
             (destination, "destination_code", order.destination_code),
             (final_destination, "final_delivery_code", order.final_delivery_code),
             (agent or not order.agent_code, "agent_code", order.agent_code),
         ]
         if not ok
     ]
-    errors += [f"lines[{index}].item_code '{line.item_code}' not found" for index, (line, product) in enumerate(zip(order.lines, products)) if not product]
     if errors:
         raise ApiError(422, errors)
 
